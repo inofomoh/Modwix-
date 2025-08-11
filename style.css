@@ -1,0 +1,9 @@
+
+/* Custom premium touches */
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+#dropzone { transition: box-shadow .2s ease, transform .08s ease; }
+#dropzone:hover { box-shadow: 0 10px 30px rgba(99,102,241,0.12); transform: translateY(-2px); }
+.template-btn { transition: transform .12s ease, box-shadow .12s ease; }
+.template-btn:hover { transform: translateY(-4px) scale(1.01); box-shadow: 0 8px 30px rgba(99,102,241,0.08); }
+.job-card { transition: transform .12s ease, box-shadow .12s ease; }
+.job-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(2,6,23,0.08); }
